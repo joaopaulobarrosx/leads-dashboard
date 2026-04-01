@@ -4,69 +4,73 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: oklch(0.98 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.55 0.15 142); /* WhatsApp Green */
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.55 0.15 142);
-  --chart-1: oklch(0.55 0.15 142); /* WhatsApp Green */
-  --chart-2: oklch(0.6 0.118 184.704); /* Blue */
-  --chart-3: oklch(0.7 0.15 85); /* Yellow-Green */
-  --chart-4: oklch(0.45 0.12 142); /* Dark Green */
-  --chart-5: oklch(0.65 0.18 160); /* Teal */
-  --radius: 0.5rem;
-  --whatsapp-green: oklch(0.55 0.15 142);
-  --whatsapp-dark-green: oklch(0.45 0.12 142);
-  --whatsapp-light-green: oklch(0.85 0.08 142);
+  /* Windows 2000 Color Palette */
+  --background: #008080; /* Classic Win2k teal desktop */
+  --foreground: #000000;
+  --card: #d4d0c8; /* Win2k classic gray */
+  --card-foreground: #000000;
+  --popover: #d4d0c8;
+  --popover-foreground: #000000;
+  --primary: #000080; /* Win2k dark navy blue */
+  --primary-foreground: #ffffff;
+  --secondary: #d4d0c8;
+  --secondary-foreground: #000000;
+  --muted: #c0c0c0;
+  --muted-foreground: #444444;
+  --accent: #0000aa;
+  --accent-foreground: #ffffff;
+  --destructive: #cc0000;
+  --destructive-foreground: #ffffff;
+  --border: #808080;
+  --input: #ffffff;
+  --ring: #000080;
+  --radius: 0rem;
+
+  /* Win2k specific tokens */
+  --win-gray: #d4d0c8;
+  --win-dark-gray: #808080;
+  --win-light-gray: #ffffff;
+  --win-title-bar: #000080;
+  --win-title-text: #ffffff;
+  --win-desktop: #008080;
+  --win-sunken: inset 1px 1px #808080, inset -1px -1px #ffffff, inset 2px 2px #404040, inset -2px -2px #d4d0c8;
+  --win-raised: inset -1px -1px #808080, inset 1px 1px #ffffff, inset -2px -2px #404040, inset 2px 2px #d4d0c8;
+  --win-button-raised: 1px 1px 0 #ffffff inset, -1px -1px 0 #404040 inset;
+
+  /* Keep WhatsApp green for status indicators */
+  --whatsapp-green: #25d366;
+  --whatsapp-dark-green: #128c7e;
+  --whatsapp-light-green: #dcf8c6;
 }
 
+/* Remove dark mode — Win2000 is always "light" */
 .dark {
-  /* Updated to dark theme with WhatsApp green accents */
-  --background: oklch(0.08 0 0); /* Very dark background like Vercel */
-  --foreground: oklch(0.95 0 0);
-  --card: oklch(0.12 0 0); /* Dark cards */
-  --card-foreground: oklch(0.95 0 0);
-  --popover: oklch(0.12 0 0);
-  --popover-foreground: oklch(0.95 0 0);
-  --primary: oklch(0.65 0.15 142); /* Brighter WhatsApp Green for dark mode */
-  --primary-foreground: oklch(0.08 0 0);
-  --secondary: oklch(0.18 0 0);
-  --secondary-foreground: oklch(0.95 0 0);
-  --muted: oklch(0.18 0 0);
-  --muted-foreground: oklch(0.65 0 0);
-  --accent: oklch(0.18 0 0);
-  --accent-foreground: oklch(0.95 0 0);
-  --destructive: oklch(0.55 0.2 25);
-  --destructive-foreground: oklch(0.95 0 0);
-  --border: oklch(0.18 0 0);
-  --input: oklch(0.18 0 0);
-  --ring: oklch(0.65 0.15 142);
-  --chart-1: oklch(0.65 0.15 142); /* WhatsApp Green */
-  --chart-2: oklch(0.6 0.15 220); /* Blue */
-  --chart-3: oklch(0.7 0.15 85); /* Yellow-Green */
-  --chart-4: oklch(0.45 0.12 142); /* Dark Green */
-  --chart-5: oklch(0.65 0.18 160); /* Teal */
-  --whatsapp-green: oklch(0.65 0.15 142);
-  --whatsapp-dark-green: oklch(0.45 0.12 142);
-  --whatsapp-light-green: oklch(0.25 0.08 142);
+  --background: #008080;
+  --foreground: #000000;
+  --card: #d4d0c8;
+  --card-foreground: #000000;
+  --popover: #d4d0c8;
+  --popover-foreground: #000000;
+  --primary: #000080;
+  --primary-foreground: #ffffff;
+  --secondary: #d4d0c8;
+  --secondary-foreground: #000000;
+  --muted: #c0c0c0;
+  --muted-foreground: #444444;
+  --accent: #0000aa;
+  --accent-foreground: #ffffff;
+  --destructive: #cc0000;
+  --destructive-foreground: #ffffff;
+  --border: #808080;
+  --input: #ffffff;
+  --ring: #000080;
+  --whatsapp-green: #25d366;
+  --whatsapp-dark-green: #128c7e;
+  --whatsapp-light-green: #dcf8c6;
 }
 
 @theme inline {
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-ms-sans);
   --font-mono: var(--font-geist-mono);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -87,23 +91,10 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: 0rem;
+  --radius-md: 0rem;
+  --radius-lg: 0rem;
+  --radius-xl: 0rem;
 }
 
 @layer base {
@@ -112,5 +103,187 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: 'Tahoma', 'MS Sans Serif', Arial, sans-serif;
+    font-size: 11px;
   }
+}
+
+/* ===== Windows 2000 Component Styles ===== */
+
+/* Win2k raised button effect */
+.win-btn {
+  background: #d4d0c8;
+  border: none;
+  box-shadow: inset -1px -1px #404040, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+  padding: 3px 10px;
+  font-family: 'Tahoma', Arial, sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+  border-radius: 0;
+}
+.win-btn:hover {
+  background: #e0ddd5;
+}
+.win-btn:active {
+  box-shadow: inset 1px 1px #404040, inset -1px -1px #ffffff, inset 2px 2px #808080, inset -2px -2px #dfdfdf;
+}
+
+/* Win2k sunken panel (inset/recessed) */
+.win-panel-sunken {
+  background: #ffffff;
+  box-shadow: inset 1px 1px #808080, inset -1px -1px #ffffff, inset 2px 2px #404040, inset -2px -2px #d4d0c8;
+}
+
+/* Win2k raised panel */
+.win-panel-raised {
+  background: #d4d0c8;
+  box-shadow: inset -1px -1px #404040, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+}
+
+/* Win2k window title bar */
+.win-titlebar {
+  background: linear-gradient(to right, #000080, #1084d0);
+  color: #ffffff;
+  font-weight: bold;
+  font-family: 'Tahoma', Arial, sans-serif;
+  font-size: 11px;
+  padding: 3px 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  user-select: none;
+}
+
+/* Win2k window chrome */
+.win-window {
+  background: #d4d0c8;
+  box-shadow: inset -1px -1px #404040, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+  border: none;
+}
+
+/* Win2k taskbar */
+.win-taskbar {
+  background: #d4d0c8;
+  box-shadow: 0 -2px 0 #ffffff, 0 -1px 0 #dfdfdf;
+  border-top: 1px solid #808080;
+}
+
+/* Win2k Start button */
+.win-start-btn {
+  background: #d4d0c8;
+  box-shadow: inset -1px -1px #404040, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+  font-weight: bold;
+  font-size: 11px;
+  font-family: 'Tahoma', Arial, sans-serif;
+  padding: 2px 8px;
+}
+
+/* Win2k table */
+.win-table {
+  font-family: 'Tahoma', Arial, sans-serif;
+  font-size: 11px;
+  border-collapse: collapse;
+  width: 100%;
+}
+.win-table th {
+  background: #d4d0c8;
+  box-shadow: inset -1px -1px #808080, inset 1px 1px #ffffff;
+  padding: 3px 6px;
+  text-align: left;
+  font-weight: bold;
+  white-space: nowrap;
+}
+.win-table td {
+  padding: 2px 6px;
+  border-bottom: 1px solid #e8e8e8;
+}
+.win-table tr:nth-child(even) td {
+  background: #ececec;
+}
+.win-table tr:hover td {
+  background: #000080;
+  color: #ffffff;
+}
+
+/* Win2k status bar */
+.win-statusbar {
+  background: #d4d0c8;
+  box-shadow: inset 0 1px #808080;
+  font-family: 'Tahoma', Arial, sans-serif;
+  font-size: 11px;
+  padding: 2px 4px;
+}
+
+/* Win2k metric card */
+.win-metric {
+  background: #d4d0c8;
+  box-shadow: inset -1px -1px #404040, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+  padding: 0;
+}
+.win-metric-value {
+  font-size: 22px;
+  font-weight: bold;
+  font-family: 'Tahoma', Arial, sans-serif;
+  color: #000080;
+}
+
+/* Win2k input */
+.win-input {
+  background: #ffffff;
+  box-shadow: inset 1px 1px #808080, inset -1px -1px #ffffff, inset 2px 2px #404040, inset -2px -2px #d4d0c8;
+  border: none;
+  padding: 2px 4px;
+  font-family: 'Tahoma', Arial, sans-serif;
+  font-size: 11px;
+  border-radius: 0;
+}
+
+/* Win2k scrollbar (cosmetic, browser-native) */
+::-webkit-scrollbar { width: 16px; height: 16px; }
+::-webkit-scrollbar-track { background: #d4d0c8; }
+::-webkit-scrollbar-thumb {
+  background: #d4d0c8;
+  box-shadow: inset -1px -1px #404040, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+}
+::-webkit-scrollbar-button {
+  background: #d4d0c8;
+  box-shadow: inset -1px -1px #404040, inset 1px 1px #ffffff;
+  height: 16px;
+  width: 16px;
+}
+
+/* Desktop wallpaper teal pattern */
+.win-desktop {
+  background-color: #008080;
+  min-height: 100vh;
+}
+
+/* Win2k badge */
+.win-badge {
+  background: #d4d0c8;
+  box-shadow: inset 1px 1px #808080, inset -1px -1px #ffffff;
+  font-size: 10px;
+  font-family: 'Tahoma', Arial, sans-serif;
+  padding: 1px 5px;
+  border-radius: 0;
+  color: #000000;
+}
+.win-badge-active {
+  background: #25d366;
+  color: #000000;
+}
+.win-badge-locked {
+  background: #c0c0c0;
+  color: #804000;
+  box-shadow: inset 1px 1px #808080, inset -1px -1px #ffffff;
+}
+.win-badge-yes {
+  background: #008000;
+  color: #ffffff;
+  box-shadow: inset 1px 1px #00b000, inset -1px -1px #005000;
+}
+.win-badge-no {
+  background: #c0c0c0;
+  color: #000000;
+  box-shadow: inset 1px 1px #e0e0e0, inset -1px -1px #808080;
 }
